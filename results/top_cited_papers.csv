@@ -1,0 +1,21 @@
+title,authors,year,citations,source
+Vision mamba: Efficient visual representation learning with bidirectional state space model,"L Zhu, B Liao, Q Zhang, X Wang, W Liu…",2024.0,2197.0,Google Scholar
+U-mamba: Enhancing long-range dependency for biomedical image segmentation,"J Ma, F Li, B Wang",2024.0,924.0,Google Scholar
+Vm-unet: Vision mamba unet for medical image segmentation,"J Ruan, J Li, S Xiang",2024.0,754.0,Google Scholar
+Segmamba: Long-range sequential modeling mamba for 3d medical image segmentation,"Z Xing, T Ye, Y Yang, G Liu, L Zhu",2024.0,584.0,Google Scholar
+Remaining Useful Life Prediction and State of Health Diagnosis for Lithium-Ion Batteries Using Particle Filter and Support Vector Regression,J. Wei; G. Dong; Z. Chen,2018.0,555.0,IEEE
+A Model-Based Method for Remaining Useful Life Prediction of Machinery,Y. Lei; N. Li; S. Gontarz; J. Lin; S. Radkowski; J. Dybala,2016.0,501.0,IEEE
+"Resampling Methods for Particle Filtering: Classification, implementation, and strategies",T. Li; M. Bolic; P. M. Djuric,2015.0,481.0,IEEE
+Videomamba: State space model for efficient video understanding,"K Li, X Li, Y Wang, Y He, Y Wang, L Wang…",2024.0,443.0,Google Scholar
+Mamba-unet: Unet-like pure visual mamba for medical image segmentation,"Z Wang, JQ Zheng, Y Zhang, G Cui, L Li",2024.0,335.0,Google Scholar
+Rsmamba: Remote sensing image classification with state space model,"K Chen, B Chen, C Liu, W Li, Z Zou…",2024.0,324.0,Google Scholar
+Medmamba: Vision mamba for medical image classification,"Y Yue, Z Li",2024.0,261.0,Google Scholar
+RS3Mamba: Visual State Space Model for Remote Sensing Image Semantic Segmentation,"X Ma, X Zhang, MO Pun",2024.0,257.0,Google Scholar
+Failure Prognosis and Applications‚ÄîA Survey of Recent Literature,M. Kordestani; M. Saif; M. E. Orchard; R. Razavi-Far; K. Khorasani,2021.0,233.0,IEEE
+Vivim: A video vision mamba for medical video segmentation,"Y Yang, Z Xing, L Yu, C Huang, H Fu, L Zhu",2024.0,188.0,Google Scholar
+Lightm-unet: Mamba assists in lightweight unet for medical image segmentation,"W Liao, Y Zhu, X Wang, C Pan, Y Wang…",2024.0,187.0,Google Scholar
+VM-UNET-V2: rethinking vision mamba UNet for medical image segmentation,"M Zhang, Y Yu, S Jin, L Gu, T Ling, X Tao",2024.0,168.0,Google Scholar
+RSMamba: Remote Sensing Image Classification With State Space Model,K. Chen; B. Chen; C. Liu; W. Li; Z. Zou; Z. Shi,2024.0,165.0,IEEE
+MEMS-Based IMU Drift Minimization: Sage Husa Adaptive Robust Kalman Filtering,M. Narasimhappa; A. D. Mahindrakar; V. C. Guizilini; M. H. Terra; S. L. Sabat,2020.0,163.0,IEEE
+Optimized Design of Parity Relation-Based Residual Generator for Fault Detection: Data-Driven Approaches,Y. Jiang; S. Yin; O. Kaynak,2021.0,162.0,IEEE
+A survey on visual mamba,"H Zhang, Y Zhu, D Wang, L Zhang, T Chen, Z Wang…",2024.0,160.0,Google Scholar

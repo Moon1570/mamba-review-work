@@ -1,0 +1,10 @@
+source,total_records,title,authors,year,doi,abstract,citations,percentage
+Arxiv,2200,2200,2200,2200,0,2200,0,45.38
+IEEE,1302,1302,1302,1302,1293,1301,708,26.86
+ACM Digital Lib,722,720,502,676,459,541,0,14.89
+medpub,271,271,271,271,269,0,0,5.59
+Google Scholar,200,200,200,197,44,200,200,4.13
+Taylor and Francis,107,107,57,107,107,0,107,2.21
+NeuralPS,18,18,18,16,16,15,0,0.37
+CVPR,16,16,16,0,0,13,0,0.33
+MICCAI,12,12,12,11,0,12,0,0.25

@@ -1,0 +1,73 @@
+# Systematic Review Configuration
+
+# Essential fields that must be present in papers
+essential_fields:
+  - title
+  # - abstract  # Uncomment if abstracts are required
+  # - doi       # Uncomment if DOIs are required
+
+# Year range for filtering (leave null to include all years)
+year_range:
+  start: null  # e.g., 2010
+  end: null    # e.g., 2024
+
+# Column name mappings for standardization
+# Map your database export columns to standard names
+column_mappings:
+  scopus:
+    Title: title
+    Authors: authors
+    Year: year
+    Source title: journal
+    DOI: doi
+    Abstract: abstract
+    Author Keywords: keywords
+  
+  pubmed:
+    Title: title
+    Authors: authors
+    Publication Year: year
+    Journal: journal
+    DOI: doi
+    Abstract: abstract
+    Keywords: keywords
+  
+  wos:
+    Article Title: title
+    Authors: authors
+    Publication Year: year
+    Source Title: journal
+    DOI: doi
+    Abstract: abstract
+    Author Keywords: keywords
+
+# Visualization settings
+visualization:
+  figure_dpi: 300
+  figure_format: png
+  default_figsize: [10, 6]
+  color_palette: viridis
+  
+# Output paths
+output:
+  processed_data: data/processed/
+  figures: figures/
+  results: results/
+
+# Search databases used (for documentation)
+databases:
+  - Scopus
+  - PubMed
+  - Web of Science
+  - IEEE Xplore
+  # Add more as needed
+
+# PRISMA stages (update these as you progress)
+prisma:
+  identification: 0
+  duplicates_removed: 0
+  screening: 0
+  excluded_screening: 0
+  eligibility: 0
+  excluded_eligibility: 0
+  included: 0
